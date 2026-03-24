@@ -1,0 +1,5 @@
+{
+  "name": "Pickleball Tournament Organizer",
+  "description": "Ứng dụng tổ chức giải đấu Pickleball với quản lý người chơi, lịch thi đấu ngẫu nhiên và bảng xếp hạng tự động.",
+  "requestFramePermissions": []
+}
